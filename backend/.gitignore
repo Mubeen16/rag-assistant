@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.sqlite3
+.DS_Store
+node_modules/
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
